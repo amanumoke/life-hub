@@ -1,0 +1,9 @@
+{
+  "name": "LifeHub Ethiopia",
+  "short_name": "LifeHub",
+  "description": "Learn, earn, trade, and healthcare — offline-friendly.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F4F5",
+  "theme_color": "#0D7377"
+}
